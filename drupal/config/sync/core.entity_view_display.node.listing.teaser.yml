@@ -10,7 +10,7 @@ dependencies:
     - field.field.node.listing.field_quantity
     - node.type.listing
   module:
-    - text
+    - text_with_summary
     - user
 _core:
   default_config_hash: aRljDYKtadt-_GQ9qzQ-rF-P00so2nnsvMGRi0E795c

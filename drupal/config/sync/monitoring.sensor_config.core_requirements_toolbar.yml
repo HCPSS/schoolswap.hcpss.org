@@ -1,12 +1,12 @@
-uuid: 250e4c25-9531-4bc9-9bec-e8a61072597f
+uuid: c2a994a6-6265-457a-9553-61ac0f1a5eb3
 langcode: en
 status: true
 dependencies:
   module:
-    - layout_discovery
-id: core_requirements_layout_discovery
-label: 'Module layout_discovery'
-description: 'Requirements of the layout_discovery module'
+    - toolbar
+id: core_requirements_toolbar
+label: 'Module toolbar'
+description: 'Requirements of the toolbar module'
 category: Requirements
 plugin_id: core_requirements
 result_class: null
@@ -14,7 +14,7 @@ value_label: null
 value_type: no_value
 caching_time: 3600
 settings:
-  module: layout_discovery
+  module: toolbar
   exclude_keys: {  }
 thresholds:
   type: none

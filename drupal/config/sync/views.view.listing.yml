@@ -320,13 +320,13 @@ display:
           click_sort_column: target_id
           type: colorbox
           settings:
-            colorbox_node_style: hide
-            colorbox_node_style_first: thumbnail
             colorbox_image_style: ''
             colorbox_gallery: post
             colorbox_gallery_custom: ''
             colorbox_caption: auto
             colorbox_caption_custom: ''
+            colorbox_node_style: hide
+            colorbox_node_style_first: thumbnail
           group_column: ''
           group_columns: {  }
           group_rows: true
@@ -676,6 +676,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''

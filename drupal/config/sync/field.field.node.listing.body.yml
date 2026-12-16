@@ -6,7 +6,7 @@ dependencies:
     - field.storage.node.body
     - node.type.listing
   module:
-    - text
+    - text_with_summary
 _core:
   default_config_hash: CZO9VkvK5lXxPdvK4tvRcIss5508HMa2Lyb3uzdu-0Y
 id: node.listing.body
@@ -22,4 +22,5 @@ default_value_callback: ''
 settings:
   display_summary: false
   required_summary: false
+  allowed_formats: {  }
 field_type: text_with_summary
