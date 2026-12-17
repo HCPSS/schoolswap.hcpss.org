@@ -1,4 +1,4 @@
-FROM reg.hcpss.org/drupal/php:8.4.28-fpm AS app
+FROM reg.hcpss.org/drupal/php:8.4.29-fpm AS app
 
 ARG VERSION="dev"
 
